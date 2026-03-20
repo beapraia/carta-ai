@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -410,7 +411,7 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="badge">✦ Powered by IA</div>
+  <div class="badge">✦ Powered by Carta.IA</div>
   <h1>Sua carta de<br>apresentação<br><em>perfeita</em> em 30s</h1>
   <p class="sub">Chega de página em branco. A IA escreve uma carta personalizada e profissional pra você em segundos.</p>
   <div class="cta-group">
@@ -588,11 +589,7 @@ Escreva APENAS a carta, sem título ou explicações.`;
   }
 
   function fakePayment() {
-    // Aqui você integraria o AbacatePay ou Stripe de verdade
-    // Por ora, simula o pagamento e libera a carta
-    paid = true;
-    document.getElementById('paywall').classList.remove('active');
-    showResult();
+    window.location.href = 'https://pay.cakto.com.br/34ngeph_813268';
   }
 
   function closePaywall() {
